@@ -86,6 +86,5 @@ This project was created as a Python practice exercise to improve programming lo
 
 **Muhammad Hassan Mussana**
 <br>
-
-Learning Python and building projects to strengthen my programming and problem-solving skills.
+AI Engineer | Python Developer | Interested in Artificial Intelligence, Robotics, and Software Development.
 
